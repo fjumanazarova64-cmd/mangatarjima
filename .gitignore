@@ -2,6 +2,7 @@
 node_modules/
 dist/
 build/
+*.tsbuildinfo
 
 # Python virtualenvs & caches
 .venv/
@@ -22,6 +23,12 @@ backend/storage/
 storage/
 uploads/
 *.log
+tarjima_qilingan.pdf
+tarjima_qilingan_sahifa.jpg
+
+# Faqat backend/tessdata/eng.traineddata saqlanadi, dublikatlar e'tiborsiz qoldiriladi
+eng.traineddata
+!backend/tessdata/eng.traineddata
 
 # Tizim fayllari
 .DS_Store
