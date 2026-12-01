@@ -1,0 +1,30 @@
+# Node modules & builds
+node_modules/
+dist/
+build/
+
+# Python virtualenvs & caches
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Muhit o'zgaruvchilari (maxfiy kalitlar)
+.env
+.env.local
+.env.*.local
+backend/.env
+server/.env
+
+# Yuklangan va vaqtinchalik fayllar
+server/uploads/
+backend/storage/
+storage/
+uploads/
+*.log
+
+# Tizim fayllari
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

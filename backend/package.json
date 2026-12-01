@@ -1,0 +1,10 @@
+{
+  "name": "mangauz-ocr-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js Tesseract + Sharp OCR worker runtime for MangaUz",
+  "dependencies": {
+    "sharp": "^0.33.5",
+    "tesseract.js": "^5.1.1"
+  }
+}

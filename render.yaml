@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: mangauz-ai
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: RENDER
+        value: "true"
+      - key: MAX_FILE_SIZE_MB
+        value: "100"
+      - key: OCR_WORKERS
+        value: "2"
+      - key: CONCURRENT_PAGES
+        value: "2"
+      - key: RENDER_DPI
+        value: "180"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

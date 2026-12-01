@@ -1,0 +1,17 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+backend/.venv/
+backend/node_modules/
+backend/storage/
+backend/__pycache__/
+backend/**/__pycache__/
+storage/
+server/uploads/
+.git/
+*.log
+.env
+backend/.env
+server/.env
+tarjima_qilingan.pdf
+tarjima_qilingan_sahifa.jpg
